@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+  <style>
+/* Backbone CSS for Resume Template 1 */
+
+/* Basic */
+
+#vue-smart-pages-preview {
+  background-color: white;
+  color: black;
+  text-align: left;
+  -moz-hyphens: auto;
+  -ms-hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+#vue-smart-pages-preview p,
+#vue-smart-pages-preview li,
+#vue-smart-pages-preview dl {
+  margin: 0;
+}
+
+/* Headings */
+
+#vue-smart-pages-preview h1,
+#vue-smart-pages-preview h2,
+#vue-smart-pages-preview h3 {
+  font-weight: bold;
+}
+
+#vue-smart-pages-preview h1 {
+  font-size: 2.5em;
+  letter-spacing: 0.1em;
+  text-align: center;
+  margin-bottom: 0.25em;
+}
+
+#vue-smart-pages-preview h2,
+#vue-smart-pages-preview h3 {
+  margin-bottom: 0.25em;
+  margin-top: 1.0em;
+  font-size: 1.2em;
+}
+
+#vue-smart-pages-preview h1,
+#vue-smart-pages-preview h2 {
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: darkgrey;
+}
+
+/* Lists */
+
+#vue-smart-pages-preview ul,
+#vue-smart-pages-preview ol {
+  padding-left: 1.5em;
+  margin: 0.2em 0 1.0em 0;
+}
+
+#vue-smart-pages-preview ul {
+  list-style-type: disc;
+}
+
+#vue-smart-pages-preview ol {
+  list-style-type: decimal;
+}
+
+/* Definition Lists */
+
+#vue-smart-pages-preview dl {
+  display: flex;
+}
+
+#vue-smart-pages-preview dl dt,
+#vue-smart-pages-preview dl dd:not(:last-child) {
+  flex: 1;
+}
+
+/* Tex */
+
+#vue-smart-pages-preview :not(span.katex-display) > span.katex {
+  font-size: 1em !important;
+}
+
+/* SVG & Images */
+
+#vue-smart-pages-preview svg.iconify {
+  vertical-align: -0.2em;
+}
+
+#vue-smart-pages-preview img {
+  max-width: 100%;
+}
+
+/* Header */
+
+#vue-smart-pages-preview .resume-header {
+  text-align: center;
+}
+
+#vue-smart-pages-preview .resume-header h1 {
+  text-align: center;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+#vue-smart-pages-preview .resume-header-item:not(.no-separator)::after {
+  content: " | ";
+}
+
+/* Citations */
+
+#vue-smart-pages-preview ul.crossref-list {
+  padding-left: 1.2em;
+}
+
+#vue-smart-pages-preview li.crossref-item p {
+  margin-left: 0.5em;
+}
+
+#vue-smart-pages-preview li.crossref-item::marker {
+  content: attr(data-caption);
+}
+
+#vue-smart-pages-preview sup.crossref-ref {
+  font-size: 100%;
+  top: 0;
+}
+
+/* Dark & print mode */
+
+.dark #vue-smart-pages-preview {
+  background-color: #334155;
+  color: #e5e7eb;
+}
+
+@media print {
+  #vue-smart-pages-preview {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  .dark #vue-smart-pages-preview a {
+    color: black !important;
+  }
+}
+
+    /* Dynamic Styles */
+    body {
+      font-family: Verdana, HKST;
+      font-size: 12px;
+      background-color: #f5f5f5;
+      color: black;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    
+    #vue-smart-pages-preview {
+      background-color: white;
+      width: 793px;
+      max-width: 100%;
+      padding: 55px 45px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      box-sizing: border-box;
+    }
+    
+    :not(.resume-header-item) > a {
+      color: #000000;
+    }
+    
+    h1, h2, h3 {
+      color: #000000;
+    }
+    
+    h1, h2 {
+      border-bottom-color: #000000;
+    }
+    
+    p, li {
+      line-height: 1.30;
+    }
+    
+    h2, h3 {
+      line-height: 1.50;
+    }
+    
+    dl {
+      line-height: 1.35;
+    }
+    
+    h2 {
+      margin-top: 5px;
+    }
+    
+    @media print {
+      body {
+        background-color: white;
+        padding: 0;
+        margin: 0;
+      }
+      
+      #vue-smart-pages-preview {
+        width: 100%;
+        max-width: none;
+        box-shadow: none;
+        margin: 0;
+        padding: 55px 45px;
+      }
+      
+      @page {
+        size: A4;
+        margin: 0;
+      }
+    }
+  
+  </style>
+</head>
+<body>
+  <main id="vue-smart-pages-preview">
+<div class="resume-header"></div><h1>Bruce Wayne</h1>
+<dl>
+<dt><span class="iconify" data-icon="charm:person"></span> <a href="https://example.com/" target="_blank" rel="noopener">example.com</a></dt>
+<dd><span class="iconify" data-icon="tabler:brand-github"></span> <a href="https://github.com/example" target="_blank" rel="noopener">github.com/example</a></dd>
+<dd><span class="iconify" data-icon="tabler:phone"></span> <a href="https://wa.me/11234567890" target="_blank" rel="noopener">(+1) 123-456-7890</a></dd>
+</dl>
+<dl>
+<dt><span class="iconify" data-icon="ic:outline-location-on"></span> 1234 Abc Street, Example, EX 01234</dt>
+<dd><span class="iconify" data-icon="tabler:brand-linkedin"></span> <a href="https://linkedin.com/in/example/" target="_blank" rel="noopener">linkedin.com/in/example</a></dd>
+<dd><span class="iconify" data-icon="tabler:mail"></span> <a href="mailto:mail@example.com">email@example.com</a></dd>
+</dl>
+<h2>Experience</h2>
+<dl>
+<dt><strong>Machine Learning Engineer Intern</strong></dt>
+<dd><strong>Slow Feet Technology</strong></dd>
+<dd><strong>Jul 2021 - Present</strong></dd>
+</dl>
+<ul>
+<li>Devised a new food-agnostic formulation for fine-grained cross-ingredient meal cooking and subsumed the recent popular works into the proposed scheme</li>
+<li>Proposed a cream of mushroom soup recipe which is competitive when compared with the SOTA recipes with complex steps by only altering the way of cutting mushroom, published in NeurIPS 2099 (see <sup class="crossref-ref"><a href="#crossref1" id="crossref-ref1">P1</a></sup>)</li>
+<li>Developed a pan for meal cooking which is benefiting the group members' research work</li>
+</ul>
+<dl>
+<dt><strong>Reseach Intern</strong></dt>
+<dd><strong>Paddling University</strong></dd>
+<dd><strong>Aug 2020 - Present</strong></dd>
+</dl>
+<ul>
+<li>Designed an efficient method for mapo tofu quality estimation via thermometer</li>
+<li>Proposed a fast stir frying algorithm for tofu cooking problems, which specifies the amount of the hot sauce instead of using terms like &quot;as much as you can&quot;, published in CVPR 2077 (see <sup class="crossref-ref"><a href="#crossref2" id="crossref-ref2">P2</a></sup>)</li>
+<li>Outperformed SOTA methods while cooking much more efficient in experiments on popular tofu</li>
+</ul>
+<dl>
+<dt><strong>Research Assistant</strong></dt>
+<dd><strong>Huangdu Institute of Technology</strong></dd>
+<dd><strong>Mar 2020 - Jun 2020</strong></dd>
+</dl>
+<ul>
+<li>Proposed a novel framework consisting of a spoon and a pair of chopsticks for eating mapo toufu</li>
+<li>Designed a tofu filtering strategy inspired by beans grinding method for building a dataset for this new task</li>
+<li>Designed two new evaluation criteria to assess the novelty and diversity of the eating plans</li>
+<li>Outperformed baselines and existed methods substantially in terms of diversity, novelty and coherence</li>
+</ul>
+<dl>
+<dt><strong>Reseach Intern</strong></dt>
+<dd><strong>Paddling University</strong></dd>
+<dd><strong>Jul 2018 - Aug 2018</strong></dd>
+</dl>
+<ul>
+<li>Designed two sandwiches consisting of breads and meat of two traditional bacon cheese burgers to make use of unused ingredients</li>
+<li>Utilized the structure duality to boost the cooking speed of two dual tasks based on shared ingredients</li>
+<li>Outperformed strong baselines on QWE'15 and ASDF'14 dataset</li>
+</ul>
+<h2>Education</h2>
+<dl>
+<dt><strong>M.S. in Computer Science</strong></dt>
+<dd><strong>Sep 2021 - Jan 2023</strong></dd>
+</dl>
+<dl>
+<dt>University of Charles River</dt>
+<dd>Boston, MA</dd>
+</dl>
+<dl>
+<dt><strong>B.Eng. in Software Engineering</strong></dt>
+<dd><strong>Sep 2016 - Jul 2020</strong></dd>
+</dl>
+<dl>
+<dt>Huangdu Institute of Technology</dt>
+<dd>Shanghai, China</dd>
+</dl>
+<h2>Skills</h2>
+<p><strong>Programming Languages:</strong> <span class="iconify" data-icon="vscode-icons:file-type-python"></span> Python, <span class="iconify" data-icon="vscode-icons:file-type-js-official"></span> JavaScript / <span class="iconify" data-icon="vscode-icons:file-type-typescript-official"></span> TypeScript, <span class="iconify" data-icon="vscode-icons:file-type-html"></span> HTML / <span class="iconify" data-icon="vscode-icons:file-type-css"></span> CSS, <span class="iconify" data-icon="logos:java" data-inline="false"></span> Java</p>
+<p><strong>Tools and Frameworks:</strong> Git, PyTorch, Keras, scikit-learn, Linux, Vue, React, Django, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>LaTeX</mtext></mrow><annotation encoding="application/x-tex">\LaTeX</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8988em;vertical-align:-0.2155em;"></span><span class="mord text"><span class="mord textrm">L</span><span class="mspace" style="margin-right:-0.36em;"></span><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6833em;"><span style="top:-2.905em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord"><span class="mord textrm mtight sizing reset-size6 size3">A</span></span></span></span></span></span><span class="mspace" style="margin-right:-0.15em;"></span><span class="mord text"><span class="mord textrm">T</span><span class="mspace" style="margin-right:-0.1667em;"></span><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.4678em;"><span style="top:-2.7845em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord textrm">E</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2155em;"><span></span></span></span></span><span class="mspace" style="margin-right:-0.125em;"></span><span class="mord textrm">X</span></span></span></span></span></span></p>
+<p><strong>Languages:</strong> English (proficient), Indonesia (native)</p>
+<h2>Awards and Honors</h2>
+<dl>
+<dt><strong>Gold</strong>, International Collegiate Catching Fish Contest (ICCFC)</dt>
+<dd>2018</dd>
+</dl>
+<dl>
+<dt><strong>First Prize</strong>, China National Scholarship for Outstanding Dragons</dt>
+<dd>2017, 2018</dd>
+</dl>
+<h2>Publications</h2>
+<ul class="crossref-list"><li id="crossref1" class="crossref-item" data-caption="P1"><p><strong>Eating is All You Need</strong></p>
+<p><u>Haha Ha</u>, San Zhang</p>
+<p><em>Conference on Neural Information Processing Systems (NeurIPS), 2099</em></p>
+</li>
+</ul>
+<ul class="crossref-list"><li id="crossref2" class="crossref-item" data-caption="P2"><p><strong>You Only Cook Once: Unified, Real-Time Mapo Tofu Recipe</strong></p>
+<p><u>Haha Ha</u>, San Zhang, Si Li, Wu Wang</p>
+<p><em>Computer Vision and Pattern Recognition Conference (CVPR), 2077 <strong>(Best Paper Honorable Mention)</strong></em></p>
+</li>
+</ul>
+
+  </main>
+</body>
+</html>
